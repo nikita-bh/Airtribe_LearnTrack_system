@@ -1,0 +1,8 @@
+##Why you used ArrayList instead of array?
+In this project, ArrayList is used instead of arrays because the number of students, courses, and enrollments is not fixed. Arrays in Java have a fixed size, which makes them less suitable for applications where data can grow or change dynamically. ArrayList provides flexibility by allowing dynamic resizing and also offers built-in methods like add and remove, which simplifies data handling and improves code readability.
+
+##Where you used static members and why
+Static members are used in the IdGenerator class to maintain unique ID counters for students, courses, and enrollments. These counters need to be shared across the entire application to ensure that each entity gets a unique ID. By declaring them as static, they belong to the class rather than individual objects, which avoids duplication and eliminates the need to create an instance of the class every time an ID is generated. The corresponding methods are also static since they operate only on static data and do not depend on any object state.
+
+##Where you used inheritance and what you gained from it
+Inheritance is used in the custom exception class StudentNotFoundException, which extends RuntimeException. This allows the application to define a meaningful and specific error when a student is not found, while still leveraging Java’s built-in exception handling mechanism. Using inheritance in this way improves code clarity and makes error handling more structured. The choice of extending RuntimeException makes it an unchecked exception, which is suitable for this scenario because it represents a logical error in the application rather than a recoverable condition that must be explicitly handled.
