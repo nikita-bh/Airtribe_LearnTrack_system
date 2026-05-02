@@ -133,3 +133,4 @@ Enrollment --> Course : references (courseId)
 Student --> IdGenerator : uses
 Course --> IdGenerator : uses
 EnrollmentService --> IdGenerator : uses
+Submission branch update
